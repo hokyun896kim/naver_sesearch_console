@@ -1,701 +1,701 @@
 {
-  "updated": "2026-11-16 00:52",
+  "updated": "2026-11-23 01:28",
   "device": "mo",
   "ages": "40~59",
   "items": [
     {
       "group": "종부세",
       "lunar": false,
-      "recent4": 12.1,
-      "prev4": 6.3,
-      "momentum": 1.92,
-      "yoy": 0.8,
-      "peak_pct": 12,
+      "recent4": 15.7,
+      "prev4": 5.7,
+      "momentum": 2.75,
+      "yoy": 0.63,
+      "peak_pct": 16,
       "peaks": [
         {
           "peak_mmdd": "11-24",
           "share": 1.0,
-          "days_to_peak": 8,
+          "days_to_peak": 1,
           "publish_on": "2026-11-19"
         },
         {
           "peak_mmdd": "12-01",
           "share": 0.63,
-          "days_to_peak": 15,
+          "days_to_peak": 8,
           "publish_on": "2026-11-26"
         },
         {
           "peak_mmdd": "07-14",
-          "share": 0.84,
-          "days_to_peak": 240,
+          "share": 0.83,
+          "days_to_peak": 233,
           "publish_on": "2027-07-09"
         },
         {
           "peak_mmdd": "08-03",
-          "share": 0.75,
-          "days_to_peak": 260,
+          "share": 0.74,
+          "days_to_peak": 253,
           "publish_on": "2027-07-29"
         }
       ],
       "next": {
         "peak_mmdd": "11-24",
         "share": 1.0,
-        "days_to_peak": 8,
+        "days_to_peak": 1,
         "publish_on": "2026-11-19"
       },
-      "d_momentum": 1.03,
-      "d_peak_pct": 5
+      "d_momentum": 0.83,
+      "d_peak_pct": 4
     },
     {
       "group": "건강보험료율 발표",
       "lunar": false,
-      "recent4": 9.6,
-      "prev4": 5.1,
-      "momentum": 1.88,
-      "yoy": 1.08,
-      "peak_pct": 10,
+      "recent4": 4.6,
+      "prev4": 10.4,
+      "momentum": 0.44,
+      "yoy": 0.2,
+      "peak_pct": 5,
       "peaks": [
         {
           "peak_mmdd": "11-24",
           "share": 1.0,
-          "days_to_peak": 8,
+          "days_to_peak": 1,
           "publish_on": "2026-11-19"
         },
         {
           "peak_mmdd": "12-01",
           "share": 0.84,
-          "days_to_peak": 15,
+          "days_to_peak": 8,
           "publish_on": "2026-11-26"
         },
         {
           "peak_mmdd": "01-26",
-          "share": 0.51,
-          "days_to_peak": 71,
+          "share": 0.52,
+          "days_to_peak": 64,
           "publish_on": "2027-01-21"
         },
         {
           "peak_mmdd": "05-05",
           "share": 0.49,
-          "days_to_peak": 170,
+          "days_to_peak": 163,
           "publish_on": "2027-04-30"
         }
       ],
       "next": {
         "peak_mmdd": "11-24",
         "share": 1.0,
-        "days_to_peak": 8,
+        "days_to_peak": 1,
         "publish_on": "2026-11-19"
       },
-      "d_momentum": -0.04,
-      "d_peak_pct": 0
-    },
-    {
-      "group": "연금저축 세액공제",
-      "lunar": false,
-      "recent4": 14.1,
-      "prev4": 13.4,
-      "momentum": 1.05,
-      "yoy": 0.34,
-      "peak_pct": 14,
-      "peaks": [
-        {
-          "peak_mmdd": "11-25",
-          "share": 0.48,
-          "days_to_peak": 9,
-          "publish_on": "2026-11-20"
-        },
-        {
-          "peak_mmdd": "12-29",
-          "share": 1.0,
-          "days_to_peak": 43,
-          "publish_on": "2026-12-24"
-        },
-        {
-          "peak_mmdd": "01-20",
-          "share": 0.81,
-          "days_to_peak": 65,
-          "publish_on": "2027-01-15"
-        },
-        {
-          "peak_mmdd": "02-03",
-          "share": 0.68,
-          "days_to_peak": 79,
-          "publish_on": "2027-01-29"
-        }
-      ],
-      "next": {
-        "peak_mmdd": "11-25",
-        "share": 0.48,
-        "days_to_peak": 9,
-        "publish_on": "2026-11-20"
-      },
-      "d_momentum": 0.12,
-      "d_peak_pct": 2
+      "d_momentum": -1.44,
+      "d_peak_pct": -5
     },
     {
       "group": "지역 건강보험료",
       "lunar": false,
-      "recent4": 8.8,
-      "prev4": 7.8,
-      "momentum": 1.13,
-      "yoy": 0.44,
-      "peak_pct": 9,
+      "recent4": 9.9,
+      "prev4": 8.4,
+      "momentum": 1.18,
+      "yoy": 0.4,
+      "peak_pct": 10,
       "peaks": [
         {
           "peak_mmdd": "11-25",
-          "share": 0.8,
-          "days_to_peak": 9,
+          "share": 0.75,
+          "days_to_peak": 2,
           "publish_on": "2026-11-20"
         },
         {
           "peak_mmdd": "12-02",
           "share": 0.69,
-          "days_to_peak": 16,
+          "days_to_peak": 9,
           "publish_on": "2026-11-27"
         },
         {
           "peak_mmdd": "01-20",
           "share": 0.68,
-          "days_to_peak": 65,
+          "days_to_peak": 58,
           "publish_on": "2027-01-15"
         },
         {
           "peak_mmdd": "05-18",
           "share": 1.0,
-          "days_to_peak": 183,
+          "days_to_peak": 176,
           "publish_on": "2027-05-13"
         }
       ],
       "next": {
         "peak_mmdd": "11-25",
-        "share": 0.8,
-        "days_to_peak": 9,
+        "share": 0.75,
+        "days_to_peak": 2,
         "publish_on": "2026-11-20"
       },
-      "d_momentum": 0.03,
-      "d_peak_pct": 0
+      "d_momentum": 0.05,
+      "d_peak_pct": 1
     },
     {
       "group": "난방비",
       "lunar": false,
-      "recent4": 7.3,
-      "prev4": 2.8,
-      "momentum": 2.61,
-      "yoy": 0.41,
-      "peak_pct": 7,
+      "recent4": 8.1,
+      "prev4": 3.6,
+      "momentum": 2.25,
+      "yoy": 0.4,
+      "peak_pct": 8,
       "peaks": [
         {
           "peak_mmdd": "12-16",
           "share": 0.82,
-          "days_to_peak": 30,
+          "days_to_peak": 23,
           "publish_on": "2026-12-11"
         },
         {
           "peak_mmdd": "01-06",
           "share": 1.0,
-          "days_to_peak": 51,
+          "days_to_peak": 44,
           "publish_on": "2027-01-01"
         },
         {
           "peak_mmdd": "02-24",
           "share": 0.71,
-          "days_to_peak": 100,
+          "days_to_peak": 93,
           "publish_on": "2027-02-19"
         }
       ],
       "next": {
         "peak_mmdd": "12-16",
         "share": 0.82,
-        "days_to_peak": 30,
+        "days_to_peak": 23,
         "publish_on": "2026-12-11"
       },
-      "d_momentum": 0.26,
+      "d_momentum": -0.36,
       "d_peak_pct": 1
     },
     {
       "group": "연말정산 미리보기",
       "lunar": false,
-      "recent4": 16.2,
-      "prev4": 0.5,
-      "momentum": 32.4,
-      "yoy": 0.74,
-      "peak_pct": 16,
+      "recent4": 25.4,
+      "prev4": 0.9,
+      "momentum": 28.22,
+      "yoy": 0.62,
+      "peak_pct": 25,
       "peaks": [
         {
           "peak_mmdd": "12-22",
           "share": 1.0,
-          "days_to_peak": 36,
+          "days_to_peak": 29,
           "publish_on": "2026-12-17"
         },
         {
           "peak_mmdd": "01-13",
           "share": 0.49,
-          "days_to_peak": 58,
+          "days_to_peak": 51,
           "publish_on": "2027-01-08"
         },
         {
-          "peak_mmdd": "11-11",
-          "share": 0.84,
+          "peak_mmdd": "11-18",
+          "share": 0.71,
           "days_to_peak": 360,
-          "publish_on": "2027-11-06"
+          "publish_on": "2027-11-13"
         }
       ],
       "next": {
         "peak_mmdd": "12-22",
         "share": 1.0,
-        "days_to_peak": 36,
+        "days_to_peak": 29,
         "publish_on": "2026-12-17"
       },
-      "d_momentum": 6.65,
-      "d_peak_pct": 6
+      "d_momentum": -4.18,
+      "d_peak_pct": 9
     },
     {
       "group": "IRP·퇴직연금",
       "lunar": false,
-      "recent4": 16.1,
-      "prev4": 15.8,
-      "momentum": 1.02,
-      "yoy": 0.25,
+      "recent4": 15.8,
+      "prev4": 16.5,
+      "momentum": 0.96,
+      "yoy": 0.24,
       "peak_pct": 16,
       "peaks": [
         {
           "peak_mmdd": "12-22",
           "share": 1.0,
-          "days_to_peak": 36,
+          "days_to_peak": 29,
           "publish_on": "2026-12-17"
         },
         {
           "peak_mmdd": "01-19",
           "share": 0.96,
-          "days_to_peak": 64,
+          "days_to_peak": 57,
           "publish_on": "2027-01-14"
         },
         {
           "peak_mmdd": "02-03",
           "share": 0.87,
-          "days_to_peak": 79,
+          "days_to_peak": 72,
           "publish_on": "2027-01-29"
         },
         {
           "peak_mmdd": "11-10",
-          "share": 0.68,
-          "days_to_peak": 359,
+          "share": 0.61,
+          "days_to_peak": 352,
           "publish_on": "2027-11-05"
         }
       ],
       "next": {
         "peak_mmdd": "12-22",
         "share": 1.0,
-        "days_to_peak": 36,
+        "days_to_peak": 29,
         "publish_on": "2026-12-17"
       },
-      "d_momentum": -0.04,
+      "d_momentum": -0.06,
       "d_peak_pct": 0
+    },
+    {
+      "group": "연금저축 세액공제",
+      "lunar": false,
+      "recent4": 14.8,
+      "prev4": 12.9,
+      "momentum": 1.15,
+      "yoy": 0.36,
+      "peak_pct": 15,
+      "peaks": [
+        {
+          "peak_mmdd": "12-29",
+          "share": 1.0,
+          "days_to_peak": 36,
+          "publish_on": "2026-12-24"
+        },
+        {
+          "peak_mmdd": "01-20",
+          "share": 0.81,
+          "days_to_peak": 58,
+          "publish_on": "2027-01-15"
+        },
+        {
+          "peak_mmdd": "02-03",
+          "share": 0.68,
+          "days_to_peak": 72,
+          "publish_on": "2027-01-29"
+        },
+        {
+          "peak_mmdd": "05-11",
+          "share": 0.46,
+          "days_to_peak": 169,
+          "publish_on": "2027-05-06"
+        }
+      ],
+      "next": {
+        "peak_mmdd": "12-29",
+        "share": 1.0,
+        "days_to_peak": 36,
+        "publish_on": "2026-12-24"
+      },
+      "d_momentum": 0.1,
+      "d_peak_pct": 1
     },
     {
       "group": "국민연금 수령",
       "lunar": false,
-      "recent4": 30.0,
-      "prev4": 52.3,
-      "momentum": 0.57,
-      "yoy": 0.52,
-      "peak_pct": 30,
+      "recent4": 28.0,
+      "prev4": 45.8,
+      "momentum": 0.61,
+      "yoy": 0.48,
+      "peak_pct": 28,
       "peaks": [
         {
           "peak_mmdd": "12-29",
           "share": 0.88,
-          "days_to_peak": 43,
+          "days_to_peak": 36,
           "publish_on": "2026-12-24"
         },
         {
           "peak_mmdd": "01-27",
           "share": 1.0,
-          "days_to_peak": 72,
+          "days_to_peak": 65,
           "publish_on": "2027-01-22"
         },
         {
           "peak_mmdd": "02-03",
           "share": 0.96,
-          "days_to_peak": 79,
+          "days_to_peak": 72,
           "publish_on": "2027-01-29"
         },
         {
           "peak_mmdd": "03-17",
           "share": 0.88,
-          "days_to_peak": 121,
+          "days_to_peak": 114,
           "publish_on": "2027-03-12"
         }
       ],
       "next": {
         "peak_mmdd": "12-29",
         "share": 0.88,
-        "days_to_peak": 43,
+        "days_to_peak": 36,
         "publish_on": "2026-12-24"
       },
-      "d_momentum": 0.01,
+      "d_momentum": 0.04,
       "d_peak_pct": -2
     },
     {
       "group": "국민연금 인상·개편",
       "lunar": false,
       "recent4": 3.3,
-      "prev4": 4.8,
-      "momentum": 0.69,
-      "yoy": 0.49,
+      "prev4": 5.2,
+      "momentum": 0.63,
+      "yoy": 0.51,
       "peak_pct": 3,
       "peaks": [
         {
           "peak_mmdd": "12-29",
           "share": 0.45,
-          "days_to_peak": 43,
+          "days_to_peak": 36,
           "publish_on": "2026-12-24"
         },
         {
           "peak_mmdd": "01-26",
           "share": 1.0,
-          "days_to_peak": 71,
+          "days_to_peak": 64,
           "publish_on": "2027-01-21"
         },
         {
           "peak_mmdd": "02-02",
           "share": 0.8,
-          "days_to_peak": 78,
+          "days_to_peak": 71,
           "publish_on": "2027-01-28"
         },
         {
           "peak_mmdd": "03-17",
           "share": 0.82,
-          "days_to_peak": 121,
+          "days_to_peak": 114,
           "publish_on": "2027-03-12"
         }
       ],
       "next": {
         "peak_mmdd": "12-29",
         "share": 0.45,
-        "days_to_peak": 43,
+        "days_to_peak": 36,
         "publish_on": "2026-12-24"
       },
-      "d_momentum": -0.08,
-      "d_peak_pct": -1
+      "d_momentum": -0.06,
+      "d_peak_pct": 0
     },
     {
       "group": "정기예금 금리",
       "lunar": false,
-      "recent4": 68.9,
-      "prev4": 74.6,
-      "momentum": 0.92,
-      "yoy": 1.13,
-      "peak_pct": 69,
+      "recent4": 67.2,
+      "prev4": 73.7,
+      "momentum": 0.91,
+      "yoy": 1.03,
+      "peak_pct": 67,
       "peaks": [
         {
           "peak_mmdd": "12-29",
           "share": 0.97,
-          "days_to_peak": 43,
+          "days_to_peak": 36,
           "publish_on": "2026-12-24"
         },
         {
           "peak_mmdd": "01-05",
           "share": 1.0,
-          "days_to_peak": 50,
+          "days_to_peak": 43,
           "publish_on": "2026-12-31"
         },
         {
           "peak_mmdd": "02-24",
           "share": 0.93,
-          "days_to_peak": 100,
+          "days_to_peak": 93,
           "publish_on": "2027-02-19"
         },
         {
           "peak_mmdd": "07-20",
           "share": 0.9,
-          "days_to_peak": 246,
+          "days_to_peak": 239,
           "publish_on": "2027-07-15"
         }
       ],
       "next": {
         "peak_mmdd": "12-29",
         "share": 0.97,
-        "days_to_peak": 43,
+        "days_to_peak": 36,
         "publish_on": "2026-12-24"
       },
-      "d_momentum": -0.04,
+      "d_momentum": -0.01,
       "d_peak_pct": -2
     },
     {
       "group": "자동차세 정기분",
       "lunar": false,
       "recent4": 1.8,
-      "prev4": 2.4,
-      "momentum": 0.75,
-      "yoy": 0.42,
+      "prev4": 2.2,
+      "momentum": 0.82,
+      "yoy": 0.43,
       "peak_pct": 2,
       "peaks": [
         {
           "peak_mmdd": "12-30",
           "share": 0.78,
-          "days_to_peak": 44,
+          "days_to_peak": 37,
           "publish_on": "2026-12-25"
         },
         {
           "peak_mmdd": "01-13",
           "share": 1.0,
-          "days_to_peak": 58,
+          "days_to_peak": 51,
           "publish_on": "2027-01-08"
         },
         {
           "peak_mmdd": "06-29",
           "share": 0.65,
-          "days_to_peak": 225,
+          "days_to_peak": 218,
           "publish_on": "2027-06-24"
         }
       ],
       "next": {
         "peak_mmdd": "12-30",
         "share": 0.78,
-        "days_to_peak": 44,
+        "days_to_peak": 37,
         "publish_on": "2026-12-25"
       },
-      "d_momentum": 0.11,
+      "d_momentum": 0.07,
       "d_peak_pct": 0
     },
     {
       "group": "퇴직금",
       "lunar": false,
-      "recent4": 46.8,
-      "prev4": 43.0,
-      "momentum": 1.09,
-      "yoy": 0.67,
-      "peak_pct": 47,
+      "recent4": 46.2,
+      "prev4": 45.6,
+      "momentum": 1.01,
+      "yoy": 0.66,
+      "peak_pct": 46,
       "peaks": [
         {
           "peak_mmdd": "12-30",
           "share": 0.91,
-          "days_to_peak": 44,
+          "days_to_peak": 37,
           "publish_on": "2026-12-25"
         },
         {
           "peak_mmdd": "01-06",
           "share": 1.0,
-          "days_to_peak": 51,
+          "days_to_peak": 44,
           "publish_on": "2027-01-01"
         },
         {
           "peak_mmdd": "02-10",
           "share": 0.95,
-          "days_to_peak": 86,
+          "days_to_peak": 79,
           "publish_on": "2027-02-05"
         },
         {
           "peak_mmdd": "03-10",
           "share": 0.86,
-          "days_to_peak": 114,
+          "days_to_peak": 107,
           "publish_on": "2027-03-05"
         }
       ],
       "next": {
         "peak_mmdd": "12-30",
         "share": 0.91,
-        "days_to_peak": 44,
+        "days_to_peak": 37,
         "publish_on": "2026-12-25"
       },
-      "d_momentum": -0.02,
-      "d_peak_pct": 0
+      "d_momentum": -0.08,
+      "d_peak_pct": -1
     },
     {
       "group": "기초연금",
       "lunar": false,
-      "recent4": 25.6,
-      "prev4": 22.8,
-      "momentum": 1.12,
-      "yoy": 1.02,
-      "peak_pct": 26,
+      "recent4": 24.0,
+      "prev4": 21.3,
+      "momentum": 1.13,
+      "yoy": 0.9,
+      "peak_pct": 24,
       "peaks": [
         {
           "peak_mmdd": "12-30",
           "share": 0.82,
-          "days_to_peak": 44,
+          "days_to_peak": 37,
           "publish_on": "2026-12-25"
         },
         {
           "peak_mmdd": "01-05",
           "share": 1.0,
-          "days_to_peak": 50,
+          "days_to_peak": 43,
           "publish_on": "2026-12-31"
         },
         {
           "peak_mmdd": "02-16",
           "share": 0.77,
-          "days_to_peak": 92,
+          "days_to_peak": 85,
           "publish_on": "2027-02-11"
         },
         {
           "peak_mmdd": "08-24",
           "share": 0.71,
-          "days_to_peak": 281,
+          "days_to_peak": 274,
           "publish_on": "2027-08-19"
         }
       ],
       "next": {
         "peak_mmdd": "12-30",
         "share": 0.82,
-        "days_to_peak": 44,
+        "days_to_peak": 37,
         "publish_on": "2026-12-25"
       },
-      "d_momentum": 0.03,
-      "d_peak_pct": 1
+      "d_momentum": 0.01,
+      "d_peak_pct": -2
     },
     {
       "group": "실업급여",
       "lunar": false,
       "recent4": 37.9,
-      "prev4": 35.9,
-      "momentum": 1.06,
-      "yoy": 0.6,
+      "prev4": 38.0,
+      "momentum": 1.0,
+      "yoy": 0.59,
       "peak_pct": 38,
       "peaks": [
         {
           "peak_mmdd": "12-30",
           "share": 0.97,
-          "days_to_peak": 44,
+          "days_to_peak": 37,
           "publish_on": "2026-12-25"
         },
         {
           "peak_mmdd": "01-06",
           "share": 1.0,
-          "days_to_peak": 51,
+          "days_to_peak": 44,
           "publish_on": "2027-01-01"
         },
         {
           "peak_mmdd": "02-03",
           "share": 0.95,
-          "days_to_peak": 79,
+          "days_to_peak": 72,
           "publish_on": "2027-01-29"
         },
         {
           "peak_mmdd": "03-03",
           "share": 0.9,
-          "days_to_peak": 107,
+          "days_to_peak": 100,
           "publish_on": "2027-02-26"
         }
       ],
       "next": {
         "peak_mmdd": "12-30",
         "share": 0.97,
-        "days_to_peak": 44,
+        "days_to_peak": 37,
         "publish_on": "2026-12-25"
       },
-      "d_momentum": 0.0,
+      "d_momentum": -0.06,
       "d_peak_pct": 0
     },
     {
       "group": "학원비·사교육",
       "lunar": false,
-      "recent4": 13.5,
-      "prev4": 12.3,
-      "momentum": 1.1,
-      "yoy": 0.62,
+      "recent4": 13.6,
+      "prev4": 13.7,
+      "momentum": 0.99,
+      "yoy": 0.59,
       "peak_pct": 14,
       "peaks": [
         {
           "peak_mmdd": "12-30",
           "share": 0.87,
-          "days_to_peak": 44,
+          "days_to_peak": 37,
           "publish_on": "2026-12-25"
         },
         {
           "peak_mmdd": "01-19",
           "share": 0.88,
-          "days_to_peak": 64,
+          "days_to_peak": 57,
           "publish_on": "2027-01-14"
         },
         {
           "peak_mmdd": "02-24",
           "share": 0.87,
-          "days_to_peak": 100,
+          "days_to_peak": 93,
           "publish_on": "2027-02-19"
         },
         {
           "peak_mmdd": "03-10",
           "share": 1.0,
-          "days_to_peak": 114,
+          "days_to_peak": 107,
           "publish_on": "2027-03-05"
         }
       ],
       "next": {
         "peak_mmdd": "12-30",
         "share": 0.87,
-        "days_to_peak": 44,
+        "days_to_peak": 37,
         "publish_on": "2026-12-25"
       },
-      "d_momentum": -0.08,
+      "d_momentum": -0.11,
       "d_peak_pct": 0
     },
     {
       "group": "자녀 용돈",
       "lunar": false,
-      "recent4": 14.8,
-      "prev4": 15.6,
+      "recent4": 14.4,
+      "prev4": 15.1,
       "momentum": 0.95,
-      "yoy": 0.55,
-      "peak_pct": 15,
+      "yoy": 0.52,
+      "peak_pct": 14,
       "peaks": [
         {
           "peak_mmdd": "12-30",
           "share": 0.95,
-          "days_to_peak": 44,
+          "days_to_peak": 37,
           "publish_on": "2026-12-25"
         },
         {
           "peak_mmdd": "01-27",
           "share": 0.97,
-          "days_to_peak": 72,
+          "days_to_peak": 65,
           "publish_on": "2027-01-22"
         },
         {
           "peak_mmdd": "02-24",
           "share": 0.93,
-          "days_to_peak": 100,
+          "days_to_peak": 93,
           "publish_on": "2027-02-19"
         },
         {
           "peak_mmdd": "03-03",
           "share": 1.0,
-          "days_to_peak": 107,
+          "days_to_peak": 100,
           "publish_on": "2027-02-26"
         }
       ],
       "next": {
         "peak_mmdd": "12-30",
         "share": 0.95,
-        "days_to_peak": 44,
+        "days_to_peak": 37,
         "publish_on": "2026-12-25"
       },
-      "d_momentum": 0.02,
-      "d_peak_pct": 0
+      "d_momentum": 0.0,
+      "d_peak_pct": -1
     },
     {
       "group": "연말정산 신고",
       "lunar": false,
-      "recent4": 0.4,
+      "recent4": 0.5,
       "prev4": 0.3,
-      "momentum": 1.33,
-      "yoy": 1.33,
+      "momentum": 1.67,
+      "yoy": 1.67,
       "peak_pct": 0,
       "peaks": [
         {
           "peak_mmdd": "01-13",
           "share": 1.0,
-          "days_to_peak": 58,
+          "days_to_peak": 51,
           "publish_on": "2027-01-08"
         }
       ],
       "next": {
         "peak_mmdd": "01-13",
         "share": 1.0,
-        "days_to_peak": 58,
+        "days_to_peak": 51,
         "publish_on": "2027-01-08"
       },
-      "d_momentum": -0.67,
+      "d_momentum": 0.34,
       "d_peak_pct": 0
     },
     {
@@ -710,208 +710,208 @@
         {
           "peak_mmdd": "01-13",
           "share": 1.0,
-          "days_to_peak": 58,
+          "days_to_peak": 51,
           "publish_on": "2027-01-08"
         }
       ],
       "next": {
         "peak_mmdd": "01-13",
         "share": 1.0,
-        "days_to_peak": 58,
+        "days_to_peak": 51,
         "publish_on": "2027-01-08"
       },
-      "d_momentum": 0.5,
+      "d_momentum": 0.0,
       "d_peak_pct": 0
     },
     {
       "group": "주택연금",
       "lunar": false,
       "recent4": 36.1,
-      "prev4": 40.6,
-      "momentum": 0.89,
-      "yoy": 0.8,
+      "prev4": 38.8,
+      "momentum": 0.93,
+      "yoy": 0.82,
       "peak_pct": 36,
       "peaks": [
         {
           "peak_mmdd": "01-27",
           "share": 0.71,
-          "days_to_peak": 72,
+          "days_to_peak": 65,
           "publish_on": "2027-01-22"
         },
         {
           "peak_mmdd": "02-09",
           "share": 1.0,
-          "days_to_peak": 85,
+          "days_to_peak": 78,
           "publish_on": "2027-02-04"
         },
         {
           "peak_mmdd": "03-10",
           "share": 0.72,
-          "days_to_peak": 114,
+          "days_to_peak": 107,
           "publish_on": "2027-03-05"
         },
         {
           "peak_mmdd": "06-09",
           "share": 0.65,
-          "days_to_peak": 205,
+          "days_to_peak": 198,
           "publish_on": "2027-06-04"
         }
       ],
       "next": {
         "peak_mmdd": "01-27",
         "share": 0.71,
-        "days_to_peak": 72,
+        "days_to_peak": 65,
         "publish_on": "2027-01-22"
       },
-      "d_momentum": -0.07,
-      "d_peak_pct": -2
+      "d_momentum": 0.04,
+      "d_peak_pct": 0
     },
     {
       "group": "설 명절비",
       "lunar": true,
       "recent4": 0.1,
-      "prev4": 0.3,
-      "momentum": 0.33,
+      "prev4": 0.1,
+      "momentum": 1.0,
       "yoy": null,
       "peak_pct": 0,
       "peaks": [
         {
           "peak_mmdd": "01-27",
           "share": 1.0,
-          "days_to_peak": 72,
+          "days_to_peak": 65,
           "publish_on": "2027-01-22"
         },
         {
           "peak_mmdd": "02-16",
           "share": 0.9,
-          "days_to_peak": 92,
+          "days_to_peak": 85,
           "publish_on": "2027-02-11"
         }
       ],
       "next": {
         "peak_mmdd": "01-27",
         "share": 1.0,
-        "days_to_peak": 72,
+        "days_to_peak": 65,
         "publish_on": "2027-01-22"
       },
-      "d_momentum": 0.08,
+      "d_momentum": 0.67,
       "d_peak_pct": 0
     },
     {
       "group": "경조사비",
       "lunar": false,
-      "recent4": 44.6,
-      "prev4": 37.7,
-      "momentum": 1.18,
-      "yoy": 0.56,
-      "peak_pct": 45,
+      "recent4": 44.5,
+      "prev4": 50.0,
+      "momentum": 0.89,
+      "yoy": 0.55,
+      "peak_pct": 44,
       "peaks": [
         {
           "peak_mmdd": "03-03",
-          "share": 0.85,
-          "days_to_peak": 107,
+          "share": 0.94,
+          "days_to_peak": 100,
           "publish_on": "2027-02-26"
         },
         {
           "peak_mmdd": "04-21",
-          "share": 0.85,
-          "days_to_peak": 156,
+          "share": 0.94,
+          "days_to_peak": 149,
           "publish_on": "2027-04-16"
         },
         {
           "peak_mmdd": "10-27",
-          "share": 0.85,
-          "days_to_peak": 345,
+          "share": 0.93,
+          "days_to_peak": 338,
           "publish_on": "2027-10-22"
         },
         {
-          "peak_mmdd": "11-11",
+          "peak_mmdd": "11-18",
           "share": 1.0,
           "days_to_peak": 360,
-          "publish_on": "2027-11-06"
+          "publish_on": "2027-11-13"
         }
       ],
       "next": {
         "peak_mmdd": "03-03",
-        "share": 0.85,
-        "days_to_peak": 107,
+        "share": 0.94,
+        "days_to_peak": 100,
         "publish_on": "2027-02-26"
       },
-      "d_momentum": -0.16,
-      "d_peak_pct": 7
+      "d_momentum": -0.29,
+      "d_peak_pct": -1
     },
     {
       "group": "근로장려금 신청",
       "lunar": false,
-      "recent4": 2.9,
-      "prev4": 1.3,
-      "momentum": 2.23,
-      "yoy": 0.55,
+      "recent4": 3.2,
+      "prev4": 1.4,
+      "momentum": 2.29,
+      "yoy": 0.43,
       "peak_pct": 3,
       "peaks": [
         {
           "peak_mmdd": "03-09",
           "share": 0.85,
-          "days_to_peak": 113,
+          "days_to_peak": 106,
           "publish_on": "2027-03-04"
         },
         {
           "peak_mmdd": "04-28",
           "share": 0.7,
-          "days_to_peak": 163,
+          "days_to_peak": 156,
           "publish_on": "2027-04-23"
         },
         {
           "peak_mmdd": "05-05",
           "share": 1.0,
-          "days_to_peak": 170,
+          "days_to_peak": 163,
           "publish_on": "2027-04-30"
         }
       ],
       "next": {
         "peak_mmdd": "03-09",
         "share": 0.85,
-        "days_to_peak": 113,
+        "days_to_peak": 106,
         "publish_on": "2027-03-04"
       },
-      "d_momentum": 1.47,
-      "d_peak_pct": 1
+      "d_momentum": 0.06,
+      "d_peak_pct": 0
     },
     {
       "group": "건강보험료 정산",
       "lunar": false,
-      "recent4": 6.5,
-      "prev4": 7.2,
-      "momentum": 0.9,
-      "yoy": 0.64,
-      "peak_pct": 6,
+      "recent4": 4.1,
+      "prev4": 8.6,
+      "momentum": 0.48,
+      "yoy": 0.42,
+      "peak_pct": 4,
       "peaks": [
         {
           "peak_mmdd": "04-14",
           "share": 1.0,
-          "days_to_peak": 149,
+          "days_to_peak": 142,
           "publish_on": "2027-04-09"
         },
         {
           "peak_mmdd": "05-12",
           "share": 0.84,
-          "days_to_peak": 177,
+          "days_to_peak": 170,
           "publish_on": "2027-05-07"
         },
         {
           "peak_mmdd": "09-01",
           "share": 0.5,
-          "days_to_peak": 289,
+          "days_to_peak": 282,
           "publish_on": "2027-08-27"
         }
       ],
       "next": {
         "peak_mmdd": "04-14",
         "share": 1.0,
-        "days_to_peak": 149,
+        "days_to_peak": 142,
         "publish_on": "2027-04-09"
       },
-      "d_momentum": -0.28,
+      "d_momentum": -0.42,
       "d_peak_pct": -2
     },
     {
@@ -926,20 +926,20 @@
         {
           "peak_mmdd": "04-28",
           "share": 1.0,
-          "days_to_peak": 163,
+          "days_to_peak": 156,
           "publish_on": "2027-04-23"
         },
         {
           "peak_mmdd": "05-04",
           "share": 0.91,
-          "days_to_peak": 169,
+          "days_to_peak": 162,
           "publish_on": "2027-04-29"
         }
       ],
       "next": {
         "peak_mmdd": "04-28",
         "share": 1.0,
-        "days_to_peak": 163,
+        "days_to_peak": 156,
         "publish_on": "2027-04-23"
       },
       "d_momentum": null,
@@ -957,186 +957,186 @@
         {
           "peak_mmdd": "05-26",
           "share": 1.0,
-          "days_to_peak": 191,
+          "days_to_peak": 184,
           "publish_on": "2027-05-21"
         }
       ],
       "next": {
         "peak_mmdd": "05-26",
         "share": 1.0,
-        "days_to_peak": 191,
+        "days_to_peak": 184,
         "publish_on": "2027-05-21"
       },
-      "d_momentum": 0.25,
-      "d_peak_pct": 1
+      "d_momentum": 0.0,
+      "d_peak_pct": 0
     },
     {
       "group": "종합소득세 환급",
       "lunar": false,
-      "recent4": 0.2,
-      "prev4": 3.3,
-      "momentum": 0.06,
-      "yoy": 0.5,
+      "recent4": 0.0,
+      "prev4": 2.9,
+      "momentum": 0.0,
+      "yoy": 0.0,
       "peak_pct": 0,
       "peaks": [
         {
           "peak_mmdd": "06-16",
           "share": 1.0,
-          "days_to_peak": 212,
+          "days_to_peak": 205,
           "publish_on": "2027-06-11"
         }
       ],
       "next": {
         "peak_mmdd": "06-16",
         "share": 1.0,
-        "days_to_peak": 212,
+        "days_to_peak": 205,
         "publish_on": "2027-06-11"
       },
-      "d_momentum": -0.13,
-      "d_peak_pct": -1
+      "d_momentum": null,
+      "d_peak_pct": 0
     },
     {
       "group": "근로장려금 지급",
       "lunar": false,
-      "recent4": 0.7,
+      "recent4": 0.8,
       "prev4": 0.5,
-      "momentum": 1.4,
-      "yoy": 0.32,
+      "momentum": 1.6,
+      "yoy": 0.3,
       "peak_pct": 1,
       "peaks": [
         {
           "peak_mmdd": "06-23",
           "share": 0.7,
-          "days_to_peak": 219,
+          "days_to_peak": 212,
           "publish_on": "2027-06-18"
         },
         {
           "peak_mmdd": "08-25",
           "share": 1.0,
-          "days_to_peak": 282,
+          "days_to_peak": 275,
           "publish_on": "2027-08-20"
         }
       ],
       "next": {
         "peak_mmdd": "06-23",
         "share": 0.7,
-        "days_to_peak": 219,
+        "days_to_peak": 212,
         "publish_on": "2027-06-18"
       },
-      "d_momentum": 0.4,
+      "d_momentum": 0.2,
       "d_peak_pct": 0
     },
     {
       "group": "재산세",
       "lunar": false,
-      "recent4": 2.7,
-      "prev4": 20.1,
-      "momentum": 0.13,
-      "yoy": 0.52,
+      "recent4": 2.6,
+      "prev4": 13.4,
+      "momentum": 0.19,
+      "yoy": 0.57,
       "peak_pct": 3,
       "peaks": [
         {
           "peak_mmdd": "07-14",
           "share": 1.0,
-          "days_to_peak": 240,
+          "days_to_peak": 233,
           "publish_on": "2027-07-09"
         },
         {
           "peak_mmdd": "09-29",
           "share": 0.58,
-          "days_to_peak": 317,
+          "days_to_peak": 310,
           "publish_on": "2027-09-24"
         }
       ],
       "next": {
         "peak_mmdd": "07-14",
         "share": 1.0,
-        "days_to_peak": 240,
+        "days_to_peak": 233,
         "publish_on": "2027-07-09"
       },
-      "d_momentum": 0.03,
+      "d_momentum": 0.06,
       "d_peak_pct": 0
     },
     {
       "group": "전기요금",
       "lunar": false,
-      "recent4": 5.9,
-      "prev4": 5.4,
-      "momentum": 1.09,
-      "yoy": 0.63,
+      "recent4": 6.1,
+      "prev4": 5.2,
+      "momentum": 1.17,
+      "yoy": 0.67,
       "peak_pct": 6,
       "peaks": [
         {
           "peak_mmdd": "07-28",
           "share": 1.0,
-          "days_to_peak": 254,
+          "days_to_peak": 247,
           "publish_on": "2027-07-23"
         },
         {
           "peak_mmdd": "08-03",
           "share": 0.87,
-          "days_to_peak": 260,
+          "days_to_peak": 253,
           "publish_on": "2027-07-29"
         }
       ],
       "next": {
         "peak_mmdd": "07-28",
         "share": 1.0,
-        "days_to_peak": 254,
+        "days_to_peak": 247,
         "publish_on": "2027-07-23"
       },
-      "d_momentum": 0.19,
+      "d_momentum": 0.08,
       "d_peak_pct": 0
     },
     {
       "group": "추석 명절비",
       "lunar": true,
-      "recent4": 0.7,
-      "prev4": 26.5,
-      "momentum": 0.03,
+      "recent4": 0.6,
+      "prev4": 1.7,
+      "momentum": 0.35,
       "yoy": null,
       "peak_pct": 1,
       "peaks": [
         {
           "peak_mmdd": "09-21",
           "share": 1.0,
-          "days_to_peak": 309,
+          "days_to_peak": 302,
           "publish_on": "2027-09-16"
         }
       ],
       "next": {
         "peak_mmdd": "09-21",
         "share": 1.0,
-        "days_to_peak": 309,
+        "days_to_peak": 302,
         "publish_on": "2027-09-16"
       },
-      "d_momentum": 0.01,
+      "d_momentum": 0.32,
       "d_peak_pct": 0
     },
     {
       "group": "종합소득세 중간예납",
       "lunar": false,
-      "recent4": 42.0,
-      "prev4": 1.2,
-      "momentum": 35.0,
-      "yoy": 0.89,
-      "peak_pct": 42,
+      "recent4": 49.6,
+      "prev4": 1.5,
+      "momentum": 33.07,
+      "yoy": 0.85,
+      "peak_pct": 50,
       "peaks": [
         {
           "peak_mmdd": "11-02",
           "share": 1.0,
-          "days_to_peak": 351,
+          "days_to_peak": 344,
           "publish_on": "2027-10-28"
         }
       ],
       "next": {
         "peak_mmdd": "11-02",
         "share": 1.0,
-        "days_to_peak": 351,
+        "days_to_peak": 344,
         "publish_on": "2027-10-28"
       },
-      "d_momentum": 8.75,
-      "d_peak_pct": 21
+      "d_momentum": -1.93,
+      "d_peak_pct": 8
     }
   ],
   "failed": []
